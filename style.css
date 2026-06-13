@@ -1,0 +1,81 @@
+.ist img{
+    float: left;
+    width: 200px;
+    
+}
+#main div{
+    display: inline-block;
+    padding: 50px;
+    
+}
+#istimage{
+    width: 45%;
+    height: 180px;
+    
+}
+#secondimage{
+     width: 45%;
+    height: 150px;
+}
+.ist p {
+   position: relative;
+   left: 20px;
+   margin: 0;
+   top: 20px;
+}
+
+body{
+    background-color: rgb(250, 249, 247);
+}
+#head{
+    font-family: "Bitcount Single", system-ui;
+    font-size: 2rem;
+    margin-left: 60px;
+}
+#text{
+    font-size: 2.5rem;
+    font-weight: bolder;
+    width: 400px;
+    text-transform: capitalize;
+    font-family: "Akt", sans-serif;
+    margin-left: 60px;
+}
+#footer{
+    text-align: right;
+    clear: both;
+    padding-right: 10%;
+    padding-top: 130px;
+}
+*{
+    box-sizing: border-box;
+}
+@media(min-width: 320px) and (max-width: 375px)
+{
+    #head{
+        width: 100px;
+        font-size: 1rem;
+    }
+    #text{
+        width: 200px;
+        font-size: 1rem;
+    }
+    .ist img{
+        float: none;
+    }
+    #main div{
+        display: block;
+    }
+    #istimage{
+        margin-bottom: 150px;
+    }
+    .ist p{
+        width:180px;
+        text-align: center;
+        position: static;
+        margin-top: 15px;
+    }
+    #footer{
+        margin-top: 100px;
+    }
+   
+}
